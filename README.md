@@ -1,2 +1,7 @@
 # GenAI_Assigment
 GenAI_Assigment
+
+https://urldefense.com/v3/__https://system-test.onvue.com/system_test?customer=pearson_vue&clientcode=ANTHROPIC&candidate_id=334031705&registration_id=554788657&locale=en-US__;!!IqUcNYopQPk7!Pb1a8CMWPRxQKVVEh0hr21VLJnHt1SOj2a45Qu0eIKOVs5cYsM2TlVOGiQOOjNUromNfweJ_dJ_xlh7mzSVw644CJqyKAr3C$
+
+
+https://urldefense.com/v3/__https://examlaunchpad.pearsonvue.com/entry-point/launch-exam/ANTHROPIC/OP?registrationToken=4eAEJTR6SHRvYTRE6ur2evFPpNpwTcF73BChWYhYkgI8JVTUcCWchQFcz5t55TXy9M52BR2c1tQaxduN78HX1esoa4knvsKOchcOknHpbBa53oAVnvM8vpmn1HXI5Zar35OKcQ*2Bg0Gqlq6XQ5RcWbw*3D*3D&locale=en-US__;JSUl!!IqUcNYopQPk7!Pb1a8CMWPRxQKVVEh0hr21VLJnHt1SOj2a45Qu0eIKOVs5cYsM2TlVOGiQOOjNUromNfweJ_dJ_xlh7mzSVw644CJrIEi07T$
